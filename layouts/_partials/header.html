@@ -1,0 +1,15 @@
+<div id="topbar" class="container">
+  <div class="branding">
+    <img src="/images/gk-logo.svg" alt="Logo GK Serwis" />
+  </div>
+
+  {{ with site.Menus.main }}
+  <nav id="main-menu">
+    <ul>
+      {{ range . }}
+      <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+      {{ end }}
+    </ul>
+  </nav>
+  {{ end }}
+</div>

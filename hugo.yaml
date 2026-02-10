@@ -1,0 +1,18 @@
+baseURL: https://gk-service.pl
+languageCode: pl-PL
+title: GK Serwis | Nowoczesna wulkanizacja | Serwis pogwarancyjny Mercedes-Benz | Rumia
+
+menus:
+  main:
+    - name: Serwis
+      url: "#workshop"
+      weight: 10
+    - name: Wulkanizacja
+      url: "#tire-service"
+      weight: 20
+    - name: O nas
+      url: "#contact"
+      weight: 30
+    - name: Kontakt
+      url: "#kontakt"
+      weight: 40

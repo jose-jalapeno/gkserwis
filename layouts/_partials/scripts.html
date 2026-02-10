@@ -1,0 +1,32 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300&family=Mohave:wght@300;500&display=swap"
+/>
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300&family=Mohave:wght@300;500&display=swap"
+/>
+
+<!-- Leaflet -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@latest/dist/leaflet.css"
+/>
+<script src="https://unpkg.com/leaflet@latest/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-providers@latest/leaflet-providers.js"></script>
+
+<script>
+  var map = L.map("map").setView([54.577228, 18.380763], 11);
+  var marker = L.marker([54.577228, 18.380763]).addTo(map);
+
+  L.tileLayer
+    .provider("Jawg.Streets", {
+      maxZoom: 19,
+      accessToken:
+        "oZvjQaaWgliSEdsLumBNxdV2COyLzePwFfJs2TxUGyFF1nOVCPQHbVlZRxv651Cw",
+    })
+    .addTo(map);
+</script>
